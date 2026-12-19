@@ -351,9 +351,10 @@ void asset_workspace(s32 big)
     for(u32 i=0;i<10;i++){asset_frame_trace[i]=0;LOOP_PAD();}
     u32 w=0,h=0;asset_dimensions(&w,&h);
     asset_frame_trace[0]=(w<<16)|(h&65535);
-    /* Leave480x480 geometry/work allocation unchanged. The240 decoder work is
-     * already guaranteed by the launcher's separate borrowed work area. */
-    if(w==240 && h==240 && asset_memory.movie_work && asset_memory.movie_capacity>=0x41c80 && !asset_back_frames[0] && !asset_back_frames[1]){
+    /* Reserve the two 480 frames early as well. The existing reservation
+     * path releases partial allocations if either attempt fails. */
+    if(((w==240 && h==240 && asset_memory.movie_work && asset_memory.movie_capacity>=0x41c80) ||
+        (w==480 && h==480)) && !asset_back_frames[0] && !asset_back_frames[1]){
         asset_frame_bytes=w*h*4;asset_frame_trace[1]=1;
     }
 #endif

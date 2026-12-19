@@ -1,5 +1,6 @@
 {
   ".gitattributes": "357037cf94b35af28c6868e8b96ed0e7f1621594497e2432ad8a696619b85ed6",
+  ".github/workflows/avant-frame-test.yml": "b4b97c0cfbcbea138b748edd7ed931b2a8b56f100f01db051ac4149590a80636",
   ".github/workflows/build.yml": "db3670b8794c8491032f0d14b36c7410d075dd0cabcc50f885329bbda479c26a",
   ".gitignore": "92255eab3c11c26f0a45f79a507a488c82ecd263de579c2a4833dfe4491deeb8",
   "LICENSE": "2f5aa1f27e40cfb107a4ceeab0bd9ac2f3734d0715d44820d9c766bb81aa96dd",
@@ -1430,7 +1431,7 @@
   "tools/e16/ceiling.py": "f6150680f037d2b373deecd16d35b60051e6c978c4ebc81944873ab17e286908",
   "tools/offdisc/asset_gap_trace.h": "b4b8c853e6774d72943a66d94fafad878e70fcb2999e7d5a018430f07d088035",
   "tools/offdisc/asset_heap.h": "64632f70a87e47da1e4e3f7252a86e0bd8926c6bc0fac54131208a7cf0cacc62",
-  "tools/offdisc/asset_memory.c": "87a6a0f71152d8d1a01f428e1f5a2d34fbd9ba8f3507b01b207e4668ce384cf7",
+  "tools/offdisc/asset_memory.c": "8d0947018ece6c024ed947d589577ce89dda5d8bebad93159408507165f4b1f2",
   "tools/offdisc/audio_dispatch.c": "541229776bd1c2056492b2fe946a123ac93d76a174165448301c2ae465a8a309",
   "tools/offdisc/audio_probe.c": "48ae19fe04f16156f1c5598ebb3d91fe91feb12732884ff8459982490872a49f",
   "tools/offdisc/boot_journal.c": "bfe7fde636b8508432764bb8e8517e4d63618239975bdd0eb22aa5665dbc49c7",
